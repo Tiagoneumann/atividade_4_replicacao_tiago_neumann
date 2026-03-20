@@ -1,0 +1,58 @@
+*{
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0px;
+
+}
+
+img{
+    width: auto;
+    height: auto;
+}
+
+.flex{
+    display: flex;
+}
+
+.bloco{
+    display: flex;
+    background-color: rgb(209, 225, 255);
+    padding: 20px;
+    margin: 15px ;
+    width: 1100px;
+    height: 285px;
+    border-radius: 16px;
+}
+
+.menor{
+    width: 800px;
+}
+
+.botao{
+    border: 0px solid;
+    width: 180px;
+    height: 30px;
+    text-align: left;
+    border-radius: 16px;
+    background-color: rgb(0, 89, 255);
+    color: white;
+    font-weight: bold;
+}
+
+.texto{
+    color: rgb(0, 89, 255);
+    padding: 50px;
+}
+
+.opcoes{
+    width: 200px;
+    justify-items: end;
+}
+
+.opcoes .botao{
+    margin: 9px 0px;
+    width: 280px;
+}
+
+
+
