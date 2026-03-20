@@ -12,45 +12,91 @@
 
 <body>
     <header>
-        <nav class="nav-bar">
-            <nav class="nome">
-                <p>Component Customizing /SCMTMS/WDCC_FWD_ORDER, Main Page "$OTR:/SCMTMS/UI_CMN/FORWARDING_ORDER"</p>
-            </nav>
-            <div class="carregamento"></div>
-            <nav class="opcoes">
-                <ul>
-                    <li><i class="fa-solid fa-floppy-disk"></i> Save</li>
-                    <li><i class="fa-solid fa-x"></i> Cancel</li>
-                    <li><i class="fa-solid fa-pencil"></i> Edit</li>
-                    <li><i class="fa-solid fa-file"></i> Save Draft</li>
-                    <li>Load Draft</li>
-                    <li><i class="fa-solid fa-arrow-rotate-left"></i></li>
-                    <li><i class="fa-solid fa-arrow-left"></i> Undo</li>
-                    <li><i class="fa-solid fa-arrow-right"></i> Redo</li>
-                    <li>Check</li>
-                    <li><i class="fa-solid fa-square"></i></li>
-                    <li><i class="fa-solid fa-square"></i></li>
-                    <li><i class="fa-solid fa-square"></i></li>
-                    <li>Additional Functions</li>
-                </ul>
-            </nav>
-        </nav>
-        </nav>
+        <div class="barra_de_tarefas" style="margin: 0px 0px 5px 0px;">
+            <button class="botao"><i class="fa-solid fa-floppy-disk"></i>Save</button>
+            <button class="botao"><i class="fa-solid fa-x"></i>Cancel</button>
+            <button class="botao"><i class="fa-solid fa-pen"></i>Edit</button>
+            <div class="sep"></div>
+            <button class="botao"><i class="fa-solid fa-print"></i>Save Draft</button>
+            <button class="botao">Load Draft</button>
+            <div class="sep"></div>
+            <button class="botao"><i class="fa-solid fa-arrow-rotate-left"></i></button>
+            <button class="botao"><i class="fa-solid fa-arrow-left"></i>Undo</button>
+            <button class="botao"><i class="fa-solid fa-arrow-right"></i>Redo</button>
+            <div class="sep"></div>
+            <button class="botao">Check</button>
+            <div class="sep"></div>
+            <button class="botao"><i class="fa-solid fa-floppy-disk"></i></button>
+            <div class="sep"></div>
+            <button class="botao"><i class="fa-solid fa-floppy-disk"></i></button>
+            <div class="sep"></div>
+            <button class="botao"><i class="fa-solid fa-floppy-disk"></i></button>
+            <div class="sep"></div>
+            <button class="botao">Additional Funtions<i class="fa-solid fa-caret-down"></i></button>
+        </div>
     </header>
     <main>
-        <div class="fundo">
-            <div class="flex">
-                <div class="bloco">
-                    <h3>Navigation</h3>
-                    <p>Repositories</p>
+        <div class="conteiner_principal">
+            <div class="barra_lateral">
+                <div class="barra_lat_cabeca"><h2>Navegação</h2><p>Repositórios</p></div>
+                <div class="barra_de_tarefas">
+                    <button class="botao"><i class="fa-solid fa-file"></i>New<i class="fa-solid fa-caret-down"></i></button>
+                    <button class="botao"><i class="fa-solid fa-trash"></i></button>
+                    <button class="botao"><i class="fa-solid fa-clone"></i></button>
+                    <div class="sep"></div>
+                    <button class="botao">Up</button>
+                    <button class="botao">Down</button>
+                    <button class="botao" style="margin-left: 18px;"><i class="fa-solid fa-wrench"></i></button>
                 </div>
-                <div>
-                    <div class="bloco espaco">
-                        <h3><i class="fa-solid fa-caret-down"></i> Overview Page Schema</h3>
-                        <p>Toolbar Schema</p>
-                        <p>Wire Schema</p>
-                    </div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th></th><th>Tipo da Página</th><th>ID da Página</th><th>Título</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td></td><td>Principal</td><td>MAIN</td><td>$DADAED$</td></tr>
+                        <tr><td></td><td>Principal</td><td>MAIN</td><td>$DADAED$</td></tr>
+                        <tr><td></td><td>Principal</td><td>MAIN</td><td>$DADAED$</td></tr>
+                        <tr><td></td><td>Principal</td><td>MAIN</td><td>$DADAED$</td></tr>
+                        <tr><td></td><td>Principal</td><td>MAIN</td><td>$DADAED$</td></tr>
+                        <tr><td></td><td>Principal</td><td>MAIN</td><td>$DADAED$</td></tr>
+                        <tr><td></td><td>Principal</td><td>MAIN</td><td>$DADAED$</td></tr>
+                        <tr><td></td><td>Principal</td><td>MAIN</td><td>$DADAED$</td></tr>
+                        <tr><td></td><td>Principal</td><td>MAIN</td><td>$DADAED$</td></tr>
+                        <tr><td></td><td>Principal</td><td>MAIN</td><td>$DADAED$</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="area_central">
+                <div class="area_cen_cabeca"><h2>Visão Geral</h2><p>Barra de Ferramentas</p><p>Ligações</p></div>
+                <div class="barra_de_tarefas">
+                    <button class="botao"><i class="fa-solid fa-file"></i>Page Master Area</i></button>
+                    <button class="botao"><i class="fa-solid fa-file"></i>Section</button>
+                    <button class="botao"><i class="fa-solid fa-file"></i>UIBB<i class="fa-solid fa-caret-down"></i></button>
+                    <button class="botao"><i class="fa-solid fa-trash"></i></button>
+                    <div class="sep"></div>
+                    <button class="botao">Up</button>
+                    <button class="botao">Down</button>
                 </div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th><i class="fa-solid fa-clone"></i></th><th>Elemento</th><th>Componente</th><th>Configuração ID</th><th>Nome Janela</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td></td><td></td><td></td><td></td><td></td></tr>
+                        <tr><td></td><td></td><td></td><td></td><td></td></tr>
+                        <tr><td></td><td></td><td></td><td></td><td></td></tr>
+                        <tr><td></td><td></td><td></td><td></td><td></td></tr>
+                        <tr><td></td><td></td><td></td><td></td><td></td></tr>
+                        <tr><td></td><td></td><td></td><td></td><td></td></tr>
+                        <tr><td></td><td></td><td></td><td></td><td></td></tr>
+                        <tr><td></td><td></td><td></td><td></td><td></td></tr>
+                        <tr><td></td><td></td><td></td><td></td><td></td></tr>
+                        <tr><td></td><td></td><td></td><td></td><td></td></tr>
+                    </tbody>
             </div>
         </div>
     </main>
